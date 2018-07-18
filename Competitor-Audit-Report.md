@@ -1,6 +1,6 @@
 # Competitor Audit Report Vs Our App
 
-Our **_Competitor_** performance would be described at following points. After the Report would be **_Compared_** with our **_"TODOS Application"_** at the actually state, that because we need a trace to follow when our application grow up with a better performance.
+Our **_Competitor_** performance would be described at following points. After Any section Report would be **_Compared_** with our **_"TODOS Application"_** at the actually state, that because we need a trace to follow when our application grow up with a better performance.
 
 ---
 
@@ -28,6 +28,7 @@ Our **_Competitor_** performance would be described at following points. After t
 ![Not Compressed-snapshot](competitor/noGzipOnScripts.png 'Not Compressed')
 
 >**Note:** The text compression of resources would be enabled on server. 
+
 ### _Our App_: 
 
 **Our timings: DOMcontent ~39ms/ Load ~41ms (Locally)**
@@ -42,6 +43,28 @@ Actually the good performance points of our App are:
 
 - Use of SVG images 
 
+ **Future Improvements TODOS:**
+
+ - Verify on server that text compression(gzip) should be enabled
+
+ - 
+
 ## Responsive Behaviour
 
+### _Competitor_: 
 
+- There's no ` <meta name='viewport'...>` on page
+
+- No media queries to style on responsive sizes detected
+
+- No stylesheets for different viewports detected
+
+- No vector images (SVG) detected
+
+### _Our App_: 
+
+- The ` <meta name='viewport'...>` has been added on head
+
+- Our main stylesheet **_'index.css'_** had basic media queries. Until the media query are simple as it is actually there's no need to separate into another css file. Otherwise if the rules for a determinate viewport are growing and changing most of the app view we must to take it into another css file and request on header to get better performance for that viewport instead of download all the **CSS** code.
+
+![media query our app](todoApp/mediaQuery.png)
