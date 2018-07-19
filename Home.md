@@ -4,7 +4,7 @@
 ![Some text](todosApp.png "Nephilim Todos")
 
 
-The **"ToDos"** App Aims to organize any path you decide to take in a simply way: just write the things you got to do on your path and **_Check it!!_** if you've already done it...easy, really?!
+The **"ToDos"** App Aims to organize any path you decide to take in a simply way: just write the things you got to do on your path and if you've already done it **_Check it!!_** ...easy, really?!
 
 Are you tired of don't know what to do and you know that there's really something to do!!?
 
