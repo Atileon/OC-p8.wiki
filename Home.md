@@ -17,4 +17,5 @@ Are you searching for a sock but you don't remember where it is??
 - Ask your Wife/Mom!!! We can't help you in that case. She don't know!!?? Hell yeah!!! We can help you now!!Now you have something to do! : **_Ship another pair of socks!_** write it!
 
 >**_Disclaimer_**: If an User write things to do but can't chek it. It's not considered a bug, it calls laziness
+
 ![Laziness](todoApp/laziness.jpg)
