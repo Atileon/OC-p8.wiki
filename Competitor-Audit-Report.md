@@ -31,9 +31,9 @@ Our **_Competitor_** performance would be described at following points. After A
 
 ### _Our App_: 
 
-**Our timings: DOMcontent ~39ms/ Load ~41ms (Locally)**
+**Our timings: DOMcontent ~6.5s/ Load ~7s (Locally), with async/defer scripts -> DOMcontent ~4.5s/ Load ~6s**
 
-Actually the timing of our app was tested locally and is faster than _Competitor App_. We got to mantain it as simple as posible.
+Actually the timing of our app was tested locally on a live-server and is faster than _Competitor App_. We got to mantain it as simple as posible.
 
 Actually the good performance points of our App are:
 
@@ -41,13 +41,7 @@ Actually the good performance points of our App are:
 
 - All the external scripts Are at the end of the body element that allows to the DOM & CSSOM render 
 
-- Use of SVG images 
-
- **Future Improvements TODOS:**
-
- - Verify on server that text compression(gzip) should be enabled
-
- - 
+- Less use of images or use of SVG images instead of  raster images however
 
 ## Responsive Behaviour
 
@@ -65,6 +59,23 @@ Actually the good performance points of our App are:
 
 - The ` <meta name='viewport'...>` has been added on head
 
-- Our main stylesheet **_'index.css'_** had basic media queries. Until the media query are simple as it is actually there's no need to separate into another css file. Otherwise if the rules for a determinate viewport are growing and changing most of the app view we must to take it into another css file and request on header to get better performance for that viewport instead of download all the **CSS** code.
+- Our main stylesheet **_'index.css'_** has basic media queries. Until the media query are simple as it is actually there's no need to separate into another css file. Otherwise if the rules for a determinate viewport are growing and changing most of the app view we must to take it into another css file and request on header to get better performance for that viewport instead of download all the useless **CSS** code for another viewport sizes.
 
 ![media query our app](todoApp/mediaQuery.png)
+
+- **SVG** images are being used for checkboxes
+
+>**NOTE:** Vector images(SVG) has an optimal adaptation to any viewport size and the most times the sizes of these images are very light instead of Raster images that are lossy images when increasing or decreasing viewports and the sizes are relative on their resolution.
+
+## **Future Improvements Thoughts:**
+
+
+ - Verify on server that text compression(gzip) is enabled
+
+ - Ads & Social script injections increase the time to load, thus be wise when, how, why and what to be added
+ 
+ - Minify our text (html/css/js) for production will increase our performance
+
+ - Keep a plain background instead of images will mantain our better performance
+
+ - It's recommended the use of SVG until we really need of another type of images(Photography i.e)
