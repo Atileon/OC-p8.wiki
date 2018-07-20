@@ -20,10 +20,22 @@ Are you searching for a sock but you don't remember where it is??
 
 ![Laziness](todoApp/laziness.jpg)
 
-> This Documentation aims to show the project, how it works(Technically) 
+> This Documentation aims to show the project, how it works(Technically) & Some other stuff
 
 ### Index.-
 
 1. The Project
 2. Installation of dependencies
+   - Jasmine Framework
+   - Some tests
+3. The App
+   - The File Structure (tree)
+      - app.js
+      - template.js
+      - store.js
+   - The Modules
+      - model.js
+      - view.js
+      - controller.js
+      
 3. Performance Audit Report
