@@ -19,3 +19,11 @@ Are you searching for a sock but you don't remember where it is??
 >**_Disclaimer_**: If an User write things to do but can't chek it. It's not considered a bug, it calls laziness
 
 ![Laziness](todoApp/laziness.jpg)
+
+> This Documentation aims to show the project, how it works(Technically) 
+
+### Index.-
+
+1. The Project
+2. Installation of dependencies
+3. Performance Audit Report
