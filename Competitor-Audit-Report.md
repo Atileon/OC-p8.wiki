@@ -1,4 +1,4 @@
-# Competitor Audit Report Vs Our App
+# Competitor Performance Vs Our App
 
 Our **_Competitor_** performance would be described at following points. After Any section Report would be **_Compared_** with our **_"TODOS Application"_** at the actually state, that because we need a trace to follow when our application grow up with a better performance.
 
