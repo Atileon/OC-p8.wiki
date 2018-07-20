@@ -11,7 +11,6 @@ Once you'd downloaded this could be the tree of files
 |  ├── store.js
 |  ├── template.js
 |  └── view.js
-├── learn.json
 ├── license.md
 ├── package-lock.json
 ├── package.json
@@ -26,6 +25,6 @@ Once you clone or downloaded the Repo type on terminal:
 ```
 $npm install
 ```
-This would install the todomvc app
 
-This would install [Jasmine](Jasmine.md) to test your code
+
+This would install [Jasmine to Test](Jasmine.md)  your code
