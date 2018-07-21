@@ -13,4 +13,4 @@ The aim of this project was achieved following four steps:
 3. [x] Analyze a Competitor App Performance / Write an [Performance Audit](https://github.com/Atileon/OC-p8/wiki/Competitor-Audit-Report) 
 4. [x] Write a Technical Documentation (This documentation)
 
-> The first two Would be explained during the Presentation of the project. The rest are on this Wiki
+> The first two would be explained during the Presentation of the project. The rest are on this Wiki
