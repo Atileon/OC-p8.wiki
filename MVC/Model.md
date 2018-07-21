@@ -59,3 +59,4 @@ Removes a model from storage
 
 ![Model.removeAll](../todoApp/modelRemoveAll.png)
 
+***[Previous < The App (How it Works)](https://github.com/Atileon/OC-p8/wiki/The-App#how-it-works)*** -------/-------/------- ***[Next > View](https://github.com/Atileon/OC-p8/wiki/MVC/View.md)***
