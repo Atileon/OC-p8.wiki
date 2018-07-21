@@ -15,4 +15,4 @@ The aim of this project was achieved following four steps:
 
 > The first two would be explained during the Presentation of the project. The rest are on this Wiki
 
-**_[Next Page - Installation of dependencies](https://github.com/Atileon/OC-p8/wiki/Installation-of-Dependencies.md)_**
+**_[Next Page - Installation of dependencies](https://github.com/Atileon/OC-p8/wiki/Installation-of-Dependencies)_**

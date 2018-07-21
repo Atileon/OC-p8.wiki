@@ -28,7 +28,7 @@ Once you clone or downloaded the Repo type on terminal:
 $npm install
 ```
 
->This would install [Jasmine](https://jasmine.github.io/) to [ Test](https://github.com/Atileon/OC-p8/wiki/Jasmine.md)  your code
+>This would install [Jasmine](https://jasmine.github.io/) to [ Test](https://github.com/Atileon/OC-p8/wiki/Jasmine)  your code
 
-**_[Next page(The App)](https://github.com/Atileon/OC-p8/wiki/The-App.md)_**
+**_[Next page(The App)](https://github.com/Atileon/OC-p8/wiki/The-App)_**
 
