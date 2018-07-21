@@ -1,4 +1,4 @@
-## Sidebar test
+## Index
 
 - [ToDos App](https://github.com/Atileon/OC-p8/wiki)
 

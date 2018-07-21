@@ -9,8 +9,10 @@ So, let's talk about the project now...
 The aim of this project was achieved following four steps:
 
 1. [x] Fix some bugs on code
-2. [x] Use Jasmine to test code
+2. [x] Use [Jasmine](https://jasmine.github.io/) to test code
 3. [x] Analyze a Competitor App Performance / Write an [Performance Audit](https://github.com/Atileon/OC-p8/wiki/Competitor-Audit-Report) 
 4. [x] Write a Technical Documentation (This documentation)
 
 > The first two would be explained during the Presentation of the project. The rest are on this Wiki
+
+**_[Next Page - Installation of dependencies](https://github.com/Atileon/OC-p8/wiki/Installation-of-Dependencies.md)_**

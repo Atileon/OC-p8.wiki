@@ -30,5 +30,5 @@ $npm install
 
 >This would install [Jasmine](https://jasmine.github.io/) to [ Test](https://github.com/Atileon/OC-p8/wiki/Jasmine.md)  your code
 
-**_[Next page(The Project)](https://github.com/Atileon/OC-p8/wiki/The-App.md)_**
+**_[Next page(The App)](https://github.com/Atileon/OC-p8/wiki/The-App.md)_**
 
