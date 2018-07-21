@@ -1,9 +1,5 @@
 ## Index
 
-- [ToDos App](https://github.com/Atileon/OC-p8/wiki)
-
-- [Competitor Audit Report](https://github.com/Atileon/OC-p8/wiki/Competitor-Audit-Report)
-
 ### [HOME](https://github.com/Atileon/OC-p8/wiki)
 1. [The Project](https://github.com/Atileon/OC-p8/wiki/The-Project)
 2. [Installation of dependencies](https://github.com/Atileon/OC-p8/wiki/Installation-of-Dependencies)
