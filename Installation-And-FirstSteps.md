@@ -1,7 +1,9 @@
 ## Installation
-Once you'd downloaded this could be the tree of files
+Once you'd downloaded or clone repo this could be the tree of files
 ```
 
+├── css
+|  └── index.css
 ├── index.html
 ├── js
 |  ├── app.js
@@ -28,5 +30,5 @@ $npm install
 
 >This would install [Jasmine](https://jasmine.github.io/) to [ Test](https://github.com/Atileon/OC-p8/wiki/Jasmine.md)  your code
 
-**_[Next page(The Project)](https://github.com/Atileon/OC-p8/wiki/The-Project.md)_**
+**_[Next page(The Project)](https://github.com/Atileon/OC-p8/wiki/The-App.md)_**
 
