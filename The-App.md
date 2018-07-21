@@ -5,9 +5,9 @@
    - B. To Do unchecked (task uncomplete)
    - C. To Do checked (task completed)
    - D. Toggle buttons to view respective items:
-      - All: All items, completed & uncompleted
-      - Active: Tasks to be completed
-      - Completed: Tasks completed
+      - ***All***: All items, completed & uncompleted
+      - ***Active***: Tasks to be completed
+      - ***Completed***: Tasks completed
    - E. Toggle All button: Check or uncheck all items
    - F. This button will clear all the tasks that had been completed
    - G. Counter of remain tasks to be completed
@@ -98,4 +98,4 @@ function Todo(name) {
 ```
 > ___Notes___: For more information about location.hash go to [w3schools](https://www.w3schools.com/jsref/prop_loc_hash.asp) or about the Window.location go to [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/API/Window/location)
 
-___[Next -> Model](https://github.com/Atileon/OC-p8/wiki/MVC/Model.md)___
+___[Next -> Model](https://github.com/Atileon/OC-p8/wiki/Model)___

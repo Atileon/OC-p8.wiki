@@ -10,7 +10,7 @@ Creates a new todo model
 - @param {string} **[title]** The title of the task
 - @param {function} **[callback]** The callback to fire after the model is created
 
-![Model.create](../todoApp/modelCreate.png)
+![Model.create](todoApp/modelCreate.png)
 
 ### Model.read
 
@@ -30,7 +30,7 @@ against.
 >
 >model.read({ foo: 'bar', hello: 'world' });
 
-![Model.read](../todoApp/modelRead.png)
+![Model.read](todoApp/modelRead.png)
 
 ### Model.update
 
@@ -41,7 +41,7 @@ the update is complete.
 - @param {object} **[data]** The properties to update and their new value
 - @param {function} **[callback]** The callback to fire when the update is complete.
 
-![Model.update](../todoApp/modelUpdate.png)
+![Model.update](todoApp/modelUpdate.png)
 
 ### Model.remove
 
@@ -49,7 +49,7 @@ Removes a model from storage
 - @param {number} **[id]** The ID of the model to delete
 - @param {function} **[callback]** The callback to fire when the removal is complete.
 
-![Model.remove](../todoApp/modelRemove.png)
+![Model.remove](todoApp/modelRemove.png)
 
 ### Model.removeAll
 
@@ -57,6 +57,6 @@ Removes a model from storage
 
 - @param {function} **[callback]** The callback to fire when the storage is wiped.
 
-![Model.removeAll](../todoApp/modelRemoveAll.png)
+![Model.removeAll](todoApp/modelRemoveAll.png)
 
-***[Previous < The App (How it Works)](https://github.com/Atileon/OC-p8/wiki/The-App#how-it-works)*** -------/-------/------- ***[Next > View](https://github.com/Atileon/OC-p8/wiki/MVC/View.md)***
+***[Previous < The App (How it Works)](https://github.com/Atileon/OC-p8/wiki/The-App#how-it-works)*** -------/-------/------- ***[Next > View](https://github.com/Atileon/OC-p8/wiki/View)***
