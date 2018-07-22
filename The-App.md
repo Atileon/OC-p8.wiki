@@ -53,6 +53,7 @@ This file contain helper functions that could be called frequently in this case 
 
 ![helpersJs](todoApp/helpersJs.png)
 
+[Go to Top](https://github.com/Atileon/OC-p8/wiki/The-App)
 ## The MVC
 
 Well, here we are, the essential components _(files)_ of our app.
@@ -98,4 +99,4 @@ function Todo(name) {
 ```
 > ___Notes___: For more information about location.hash go to [w3schools](https://www.w3schools.com/jsref/prop_loc_hash.asp) or about the Window.location go to [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/API/Window/location)
 
-___[Next -> Model](https://github.com/Atileon/OC-p8/wiki/Model)___
+___[Go to Top](https://github.com/Atileon/OC-p8/wiki/The-App)___ -------/-------/------- ___[Next -> Model](https://github.com/Atileon/OC-p8/wiki/Model)___
