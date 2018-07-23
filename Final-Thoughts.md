@@ -1,6 +1,6 @@
 ## On fixing bugs
 
-This project helped has helped to me to improve the use of devtools and a patience reading blocks of code
+This project has helped to me to improve the use of devtools and a patience reading blocks of code
 
 ## On TDD
 
