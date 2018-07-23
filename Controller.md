@@ -2,7 +2,6 @@
 
 This module takes the Model and View and acts as the controller between them
 
-- @constructor
 - ___@param{object} model___ The model instance
 - ___@param{object} view___ The view instance
 
