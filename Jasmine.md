@@ -38,7 +38,7 @@ A spec whose expectations all succeed will be passing and a spec with any failur
 |------|------|-------------|-------------|-------------|
 | description | String |   |     | Textual description of what this spec is checking |
 | testFunction | implementationCallback | \<optional\> |       | Function that contains the code of your test. If not provided the test will be pending.|
-| timeout | Int | \<optional\>  | jasmine.DEFAULT_TIMEOUT_INTERVAL | Custom timeout for an async spec.|
+| timeout | Int | \<optional\>  | ```jasmine.DEFAULT_TIMEOUT_INTERVAL``` | Custom timeout for an async spec.|
 
 ---
 
