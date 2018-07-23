@@ -18,4 +18,5 @@
       - [view.js](https://github.com/Atileon/OC-p8/wiki/View)
       - [controller.js](https://github.com/Atileon/OC-p8/wiki/Controller)
       
-3. [Performance Audit Report](https://github.com/Atileon/OC-p8/wiki/Competitor-Audit-Report#competitor-performance-vs-our-app)
+4. [Performance Audit Report](https://github.com/Atileon/OC-p8/wiki/Competitor-Audit-Report#competitor-performance-vs-our-app)
+5. [Final Thoughts](https://github.com/Atileon/OC-p8/wiki/Final-Thoughts)
