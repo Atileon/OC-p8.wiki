@@ -4,7 +4,7 @@
 1. [The Project](https://github.com/Atileon/OC-p8/wiki/The-Project)
 2. [Installation of dependencies](https://github.com/Atileon/OC-p8/wiki/Installation-of-Dependencies)
    - [Jasmine Framework](https://github.com/Atileon/OC-p8/wiki/Jasmine)
-   - [Some tests](https://github.com/Atileon/OC-p8/wiki/Jasmine#some-tests)
+   - [Example test](https://github.com/Atileon/OC-p8/wiki/Jasmine#example-test)
 3. [The App](https://github.com/Atileon/OC-p8/wiki/The-App)
    - [Visual Components](https://github.com/Atileon/OC-p8/wiki/The-App#visual-components)
    - [How it Works](https://github.com/Atileon/OC-p8/wiki/The-App#how-it-works)
