@@ -144,7 +144,7 @@ it("should show entries on start-up", function() {
     expect(view.render).toHaveBeenCalledWith("showEntries", todos);
   });
 ```
-The result is: 
+So, once you run the ___SpecRunner.html___ , the result is: 
 
 ![success](todoApp/testSuccess.png)
 
