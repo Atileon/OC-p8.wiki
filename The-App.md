@@ -12,7 +12,7 @@
    - F. This button will clear all the tasks that had been completed
    - G. Counter of remain tasks to be completed
 # How it Works
-So, essentially the app are based on [MVC](https://github.com/Atileon/OC-p8/wiki) pattern. What it means? lets explain this into a graphic
+the app are based on [MVC](https://github.com/Atileon/OC-p8/wiki) pattern. What it means? lets explain this into a graphic
 
 ![MVC](todoApp/processMVC.png)
 
@@ -56,7 +56,7 @@ This file contain helper functions that could be called frequently in this case 
 [Go to Top](https://github.com/Atileon/OC-p8/wiki/The-App)
 ## The MVC
 
-Well, here we are, the essential components _(files)_ of our app.
+Here are the essential components _(files)_ of our app.
 
 ### App
 First of all let see the **app.js** file which encloses all the modules where you will see practically how these works (see comments):
